@@ -134,7 +134,12 @@ struct QuranView: View {
         NavigationStack {
             Group {
                 if let errorMessage {
-                    ContentUnavailableView("تعذر تحميل القرآن", systemImage: "book", description: Text(errorMessage))
+                    VStack(spacing: 12) {
+                        Image(systemName: "book").font(.largeTitle).foregroundStyle(.secondary)
+                        Text("تعذر تحميل القرآن").font(.headline)
+                        Text(errorMessage).font(.subheadline).foregroundStyle(.secondary)
+                    }
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
                 } else if surahs.isEmpty {
                     ProgressView("جارٍ تحميل القرآن الكريم...")
                 } else {
