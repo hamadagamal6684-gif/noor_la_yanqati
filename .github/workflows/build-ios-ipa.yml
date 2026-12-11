@@ -16,7 +16,7 @@ jobs:
       - name: Build iOS app
         run: |
           xcodebuild \
-            -project Noor.xcodeproj \
+            -project ios/Noor.xcodeproj \
             -scheme Noor \
             -configuration Release \
             -sdk iphoneos \
