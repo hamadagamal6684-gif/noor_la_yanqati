@@ -17,7 +17,7 @@ targets:
     platform: iOS
     sources:
       - path: Sources
-      - path: Resources
+      - path: ../app/src/main/assets/quran_uthmani.json
         buildPhase: resources
     settings:
       base:
